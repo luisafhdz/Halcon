@@ -65,7 +65,7 @@ class OrderController extends Controller
     {
         $validated = $request->validate([
             'invoice_number' => 'required',
-            'customer_number' => 'required' . $order->id,
+            'customer_number' => 'required',
             'customer_name' => 'required',
             'fiscal_data' => 'required',
             'address' => 'required',
